@@ -13,15 +13,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "alcance-mvp.md",
+                "file": "vision.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "alcance-mvp"
+              "title": "vision"
+            }
+          },
+          {
+            "id": "fdd0d2e33d223a96",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "tecnologia.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "tecnologia"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -188,9 +203,12 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "10367cedbe7078da",
+  "active": "fdd0d2e33d223a96",
   "lastOpenFiles": [
-    "Vision.md",
-    "alcance-mvp.md"
+    "hoja de ruta del usuario.md",
+    "tecnologia.md",
+    "vision.md",
+    "alcance-mvp.md",
+    "Vision.md"
   ]
 }

@@ -8,7 +8,6 @@ aliases:
 creado: 2026-12-09
 estado: borrador
 ---
-
 # Cumbre: visión
 
 > [!info] Borrador v0
@@ -26,6 +25,8 @@ Una app de desarrollo personal para alcanzar el éxito mediante hábitos y plani
 
 La idea de juego es parecida a Habitica: avanzar se siente como progreso visible.
 
+Antes de usarla, la persona pasa por una formación inicial interactiva, tipo juego con cinemáticas, que la prepara en los principios de Cumbre.
+
 ## Para quién es
 
 Para personas como su creador: jóvenes que quieren mejorar y alcanzar sus metas.
@@ -37,11 +38,11 @@ Muchísimas personas están atrapadas en un bucle de decadencia: el caos interno
 ## Qué no es (por ahora)
 
 - No es la plataforma web grande de desarrollo personal. Eso queda para más adelante.
-- No lleva funciones extra hasta que la versión mínima funcione. El detalle de qué entra y qué no está en [[alcance-mvp]].
+- No lleva funciones extra hasta que lo esencial funcione. El detalle de qué entra y qué no está en [[alcance-mvp]].
 
 ## Principios de trabajo
 
-- Versión mínima primero: metas y tareas del día, marcar lo cumplido, rachas.
+- Versión mínima primero: la formación inicial con sus niveles, y después metas, tareas del día, marcar lo cumplido y rachas. Detalle en [[alcance-mvp]].
 - Pasos pequeños, una hora diaria con ayuda de IA.
 - Planear antes de programar.
 - Cada decisión se confirma antes de tomarla.
@@ -50,6 +51,7 @@ Muchísimas personas están atrapadas en un bucle de decadencia: el caos interno
 
 - [x] Definir para quién es
 - [x] Definir qué problema resuelve
-- [ ] Crear [[alcance-mvp]]
+- [x] Crear [[alcance-mvp]]
+- [x] Reflejar la formación inicial en el MVP
 
 #cumbre #mvp #vision
