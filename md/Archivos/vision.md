@@ -8,10 +8,11 @@ aliases:
 creado: 2026-12-09
 estado: borrador
 ---
+
 # Cumbre: visión
 
 > [!info] Borrador v0
-> Se completa con calma, una decisión a la vez. Siguiente nota: [[alcance-mvp]]
+> Se completa con calma, una decisión a la vez. Siguiente nota: [[alcance-mvp]]. Recorrido del usuario en [[hoja-de-ruta]] y tecnología en [[tecnologia]].
 
 ## Qué es Cumbre
 
@@ -47,11 +48,18 @@ Muchísimas personas están atrapadas en un bucle de decadencia: el caos interno
 - Planear antes de programar.
 - Cada decisión se confirma antes de tomarla.
 
+## Notas relacionadas
+
+- [[alcance-mvp]]: qué entra en el MVP y qué no
+- [[hoja-de-ruta]]: lo que ve la persona en sus primeras interacciones
+- [[tecnologia]]: con qué se construye la app
+
 ## Pendientes de este archivo
 
 - [x] Definir para quién es
 - [x] Definir qué problema resuelve
 - [x] Crear [[alcance-mvp]]
 - [x] Reflejar la formación inicial en el MVP
+- [x] Enlazar con [[hoja-de-ruta]] y [[tecnologia]]
 
 #cumbre #mvp #vision

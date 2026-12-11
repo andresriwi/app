@@ -8,6 +8,7 @@ aliases:
 creado: 2026-12-10
 estado: borrador
 ---
+
 # Cumbre: hoja de ruta del usuario
 
 > [!info] Borrador v0
@@ -17,26 +18,33 @@ estado: borrador
 
 - Lo primero que ve la persona al abrir Cumbre por primera vez es una pantalla que le pide su nombre.
 
-## El mapa de niveles
+## Paso 2: el mapa de niveles
 
+- El mapa es parte de la entrada a la app y aparece antes de la calibración inicial.
 - Los niveles se muestran en vertical, de arriba abajo. Ejemplo: del 10 al 1 (el número real de niveles está por definir).
 - Primero se ve el conjunto completo, con los niveles bloqueados desde el de arriba.
 - Luego la pantalla se desplaza hacia abajo y se enfoca en el primer nivel.
 - Ese primer nivel es el único que se selecciona automáticamente.
 
-## Piezas del recorrido
+## Paso 3: el nivel 1
 
-Ya definidas en otras notas. El orden entre ellas está por confirmar:
+- Al seleccionar el primer nivel comienza la formación inicial.
+- El nivel 1 es la cinemática inicial más la calibración: el primer principio y las preguntas para personalizar.
+- La calibración ocurre antes de ver la primera lección y antes de la primera funcionalidad fuerte de la plataforma.
 
-- Cinemática inicial
-- Calibración: primer principio y preguntas para personalizar
-- Mapa de niveles
-- Primera funcionalidad fuerte (por definir)
+## Paso 4: ejemplo de cómo funciona la app
+
+- Después de la calibración y el video, se muestra un ejemplo de cómo funciona la aplicación.
+- Es la primera funcionalidad fuerte que encuentra la persona en la plataforma.
+- En qué momento exacto del recorrido aparece: por definir.
 
 ## Pendientes de este archivo
 
-- [ ] Decidir cuándo aparece el mapa de niveles dentro del recorrido
-- [ ] Decidir cuál es la primera funcionalidad fuerte
+- [x] Decidir cuándo aparece el mapa de niveles dentro del recorrido
+- [x] Decidir qué pasa al seleccionar el primer nivel
+- [x] Decidir cuál es la primera funcionalidad fuerte
+- [ ] Describir el ejemplo de cómo funciona la app
+- [ ] Decidir en qué momento exacto aparece ese ejemplo
 - [ ] Describir la primera cinemática
 - [ ] Decidir cómo se hacen las cinemáticas (animación o video)
 

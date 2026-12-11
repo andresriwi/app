@@ -9,20 +9,20 @@ creado: 2026-12-09
 estado: borrador
 ---
 
----
-
 # Cumbre: alcance del MVP
 
 > [!info] Borrador v0
-> Parte de la [[vision]]. Regla: sin funciones extra hasta que lo esencial funcione.
+> Parte de la [[vision]]. El recorrido del usuario está en [[hoja-de-ruta]] y la tecnología en [[tecnologia]]. Regla: sin funciones extra hasta que lo esencial funcione.
 
 ## Entra en el MVP
 
 - [ ] Formación inicial
   - Experiencia interactiva tipo juego, con cinemáticas completas. Arranca con un "video" que es parte del juego.
   - La persona interactúa con cada principio a medida que avanza.
-  - **Calibración inicial:** ocurre una sola vez, antes de ver la primera lección o la primera funcionalidad fuerte de la plataforma. Enseña el primer principio y hace preguntas para conocer la situación de la persona y personalizar.
+  - **Nivel 1:** la cinemática inicial más la calibración. Ocurre una sola vez, antes de ver la primera lección o la primera funcionalidad fuerte de la plataforma. Enseña el primer principio y hace preguntas para conocer la situación de la persona y personalizar.
   - **Desbloqueo gradual:** las siguientes lecciones se abren por niveles o hitos que la persona alcanza.
+- [ ] Mapa de niveles: parte de la entrada a la app, con los niveles en vertical y el primero seleccionado automáticamente. Detalle en [[hoja-de-ruta]].
+- [ ] Ejemplo guiado de cómo funciona la app, después de la calibración y el video. Detalle en [[hoja-de-ruta]].
 - [ ] Niveles (desbloquean las lecciones)
   - Se sube de nivel al completar la lección y sus ejercicios.
   - Cuántos niveles tiene el MVP: por definir.
@@ -54,8 +54,9 @@ Candidatos que aún no entran ni se descartan. Se resuelven a medida que se defi
 - [x] Decidir el orden de construcción
 - [x] Aclarar qué parte de la formación va al inicio (calibración) y cuál se desbloquea con el uso
 - [x] Definir qué hace subir de nivel
+- [x] Elegir la tecnología. Ver [[tecnologia]]
 - [ ] Definir cuántos niveles tiene el MVP
+- [x] Decidir cuál es la primera funcionalidad fuerte: un ejemplo guiado de cómo funciona la app. Ver [[hoja-de-ruta]]
 - [ ] Decidir cada candidato de "Por decidir"
-- [ ] Elegir la tecnología (nota aparte, por crear)
 
 #cumbre #mvp #alcance
