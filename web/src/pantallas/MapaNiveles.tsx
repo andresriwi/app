@@ -21,8 +21,9 @@ const ESPACIO_ABAJO = 120
 const ALTO = ESPACIO_CUMBRE + (TOTAL_NIVELES - 1) * SEPARACION + NODO + ESPACIO_ABAJO
 
 // Posición del centro de cada nivel dentro del mapa. El 1 queda abajo y el último arriba.
+// El camino serpentea a los lados, pero empieza en el centro: así el nivel 1 queda centrado en la pantalla.
 function posicion(nivel: number) {
-  const x = ANCHO / 2 + Math.sin(nivel * 0.9) * 70
+  const x = ANCHO / 2 + Math.sin((nivel - 1) * 0.9) * 70
   const y = ESPACIO_CUMBRE + (TOTAL_NIVELES - nivel) * SEPARACION + NODO / 2
   return { x, y }
 }
