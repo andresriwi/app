@@ -5,9 +5,12 @@ const CLAVE = 'cumbre:progreso'
 
 export type Progreso = {
   nombre: string | null
+  /** Respuestas de la calibración del nivel 1, para personalizar la app. */
+  calibracion: Record<string, string>
+  nivelesCompletados: number[]
 }
 
-const PROGRESO_INICIAL: Progreso = { nombre: null }
+const PROGRESO_INICIAL: Progreso = { nombre: null, calibracion: {}, nivelesCompletados: [] }
 
 export function cargarProgreso(): Progreso {
   try {

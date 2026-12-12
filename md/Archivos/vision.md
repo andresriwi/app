@@ -53,6 +53,7 @@ Muchísimas personas están atrapadas en un bucle de decadencia: el caos interno
 - [[alcance-mvp]]: qué entra en el MVP y qué no
 - [[hoja-de-ruta]]: lo que ve la persona en sus primeras interacciones
 - [[tecnologia]]: con qué se construye la app
+- [[cinematicas]]: cómo son los videos de la formación inicial y su guion
 
 ## Pendientes de este archivo
 

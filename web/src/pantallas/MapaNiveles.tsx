@@ -9,6 +9,7 @@ import { TOTAL_NIVELES } from '../niveles'
 
 type Props = {
   nombre: string
+  completados: number[]
   alElegirNivel: (nivel: number) => void
 }
 
@@ -37,7 +38,8 @@ const camino = niveles
   })
   .join(' ')
 
-export default function MapaNiveles({ nombre, alElegirNivel }: Props) {
+export default function MapaNiveles({ nombre, completados, alElegirNivel }: Props) {
+  const nivel1Completado = completados.includes(1)
   const [mapa, animar] = useAnimate<HTMLDivElement>()
   const [recorridoTerminado, setRecorridoTerminado] = useState(false)
   // Si la persona pidió reducir animaciones en su sistema, el mapa aparece ya enfocado.
@@ -140,7 +142,7 @@ export default function MapaNiveles({ nombre, alElegirNivel }: Props) {
             onClick={() => alElegirNivel(1)}
             className="w-full max-w-sm rounded-xl bg-amber-400 px-4 py-3 text-lg font-semibold text-slate-950 transition hover:bg-amber-300"
           >
-            Empezar el nivel 1
+            {nivel1Completado ? 'Repetir el nivel 1' : 'Empezar el nivel 1'}
           </button>
         </motion.div>
       )}

@@ -25,7 +25,7 @@ estado: decidido
 ## Dónde se aplica
  
 - **Mapa de niveles:** el desplazamiento de la pantalla y el enfoque en el primer nivel, descritos en [[hoja-de-ruta]], se animan con Framer Motion.
-- **Cinemáticas:** se apoyan en Framer Motion. Si serán animación en código o video sigue por decidir.
+- **Cinemáticas:** son videos del creador (archivos `.mp4`) mostrados sin controles, dentro de un círculo que se funde con la página. Framer Motion anima lo que aparece alrededor (subtítulos, tarjetas), sincronizado con el segundo del video. Detalle en [[cinematicas]].
  
 ## Fuera por ahora
  
@@ -40,7 +40,8 @@ estado: decidido
  
 ## Pendientes de este archivo
  
-- [ ] Decidir cómo se hacen las cinemáticas (animación en código o video)
+- [x] Decidir cómo se hacen las cinemáticas: video. Ver [[cinematicas]]
+- [ ] Decidir dónde se alojan los videos cuando la app esté publicada (en el MVP van dentro del proyecto)
  
 #cumbre #mvp #tecnologia
  

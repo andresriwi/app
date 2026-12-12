@@ -31,6 +31,7 @@ estado: borrador
 - Al seleccionar el primer nivel comienza la formación inicial.
 - El nivel 1 es la cinemática inicial más la calibración: el primer principio y las preguntas para personalizar.
 - La calibración ocurre antes de ver la primera lección y antes de la primera funcionalidad fuerte de la plataforma.
+- La cinemática es un video del creador integrado en la página, en fragmentos cortos, con las preguntas de la calibración entre fragmentos. Detalle y guion en [[cinematicas]].
 
 ## Paso 4: ejemplo de cómo funciona la app
 
@@ -45,7 +46,7 @@ estado: borrador
 - [x] Decidir cuál es la primera funcionalidad fuerte
 - [ ] Describir el ejemplo de cómo funciona la app
 - [ ] Decidir en qué momento exacto aparece ese ejemplo
-- [ ] Describir la primera cinemática
-- [ ] Decidir cómo se hacen las cinemáticas (animación o video)
+- [ ] Describir la primera cinemática (hay un guion provisional en [[cinematicas]])
+- [x] Decidir cómo se hacen las cinemáticas: video del creador. Ver [[cinematicas]]
 
 #cumbre #mvp #hoja-de-ruta
