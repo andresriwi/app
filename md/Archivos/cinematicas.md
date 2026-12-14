@@ -12,7 +12,7 @@ estado: borrador
 # Cumbre: cinemáticas
 
 > [!info] Decisión tomada, guion en borrador
-> Cómo son las cinemáticas de la formación inicial. Parte de [[hoja-de-ruta]] (paso 3) y de [[tecnologia]].
+> Cómo son las cinemáticas de la formación inicial. Parte de [[recorrido-del-usuario]] (paso 3) y de [[tecnologia]].
 
 ## Decisión
 

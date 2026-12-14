@@ -1,6 +1,6 @@
 # Objetivos de cada nivel
 
-Para qué existen los niveles: [[objetivo-de-los-niveles]].
+Para qué existen los niveles: [[objetivo-de-los-niveles]]. Los temas del seminario para elegir los principios: [[temas-del-seminario]].
 
 Cada nivel responde a lo mismo:
 - **Principio:** qué principio de la psicología del logro presenta.
@@ -10,7 +10,7 @@ Cada nivel responde a lo mismo:
 ## Nivel 1 — [[nivel-1]]
 - **Qué es:** la cinemática inicial más la calibración. Ocurre una sola vez.
 - **Principio:** el primero. Por definir cuál.
-- **Funcionalidad:** el ejemplo guiado de cómo funciona la app (ver [[hoja-de-ruta]]).
+- **Funcionalidad:** el ejemplo guiado de cómo funciona la app (ver [[recorrido-del-usuario]]).
 - **Para pasarlo:** ver la cinemática y responder las preguntas de calibración.
 
 ## Nivel 2 — [[nivel-2]]

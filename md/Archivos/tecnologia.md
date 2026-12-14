@@ -12,7 +12,7 @@ estado: decidido
 # Cumbre: tecnología
  
 > [!info] Decisión tomada
-> Casi todo el código lo escribirá la IA, así que se eligió lo que ella domina mejor y lo que sirve para cinemáticas e interacción. Parte del [[alcance-mvp]] y de la [[hoja-de-ruta]].
+> Casi todo el código lo escribirá la IA, así que se eligió lo que ella domina mejor y lo que sirve para cinemáticas e interacción. Parte del [[alcance-mvp]] y de la [[recorrido-del-usuario]].
  
 ## Decisión
  
@@ -24,7 +24,7 @@ estado: decidido
  
 ## Dónde se aplica
  
-- **Mapa de niveles:** el desplazamiento de la pantalla y el enfoque en el primer nivel, descritos en [[hoja-de-ruta]], se animan con Framer Motion.
+- **Mapa de niveles:** el desplazamiento de la pantalla y el enfoque en el primer nivel, descritos en [[recorrido-del-usuario]], se animan con Framer Motion.
 - **Cinemáticas:** son videos del creador (archivos `.mp4`) mostrados sin controles, dentro de un círculo que se funde con la página. Framer Motion anima lo que aparece alrededor (subtítulos, tarjetas), sincronizado con el segundo del video. Detalle en [[cinematicas]].
  
 ## Fuera por ahora
@@ -42,6 +42,7 @@ estado: decidido
  
 - [x] Decidir cómo se hacen las cinemáticas: video. Ver [[cinematicas]]
 - [ ] Decidir dónde se alojan los videos cuando la app esté publicada (en el MVP van dentro del proyecto)
+- [ ] Elegir la plataforma de pagos para cobrar la mensualidad, y cómo se maneja la prueba gratis. Ver [[modelo-de-negocio]]
  
 #cumbre #mvp #tecnologia
  

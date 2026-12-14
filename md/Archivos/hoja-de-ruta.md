@@ -1,52 +1,47 @@
 ---
 tags:
   - cumbre
-  - mvp
   - hoja-de-ruta
 aliases:
   - Hoja de ruta
-creado: 2026-12-10
+creado: 2026-12-13
 estado: borrador
 ---
 
-# Cumbre: hoja de ruta del usuario
+# Cumbre: hoja de ruta del proyecto
 
 > [!info] Borrador v0
-> Recorrido que ve la persona en sus primeras interacciones. Parte de [[alcance-mvp]]. La tecnología está en [[tecnologia]].
+> El plan para construir Cumbre, por fases, desde la idea hasta el lanzamiento. Lo que ve la persona al usar la app está en [[recorrido-del-usuario]]; qué entra en la primera versión, en [[alcance-mvp]].
 
-## Paso 1: pedir el nombre
+## Fase 0: dejar toda la app en las notas ⬅️ estamos aquí
 
-- Lo primero que ve la persona al abrir Cumbre por primera vez es una pantalla que le pide su nombre.
+Desde el 2026-12-13 no se toca código: primero se describe la app completa en estas notas.
 
-## Paso 2: el mapa de niveles
+- [x] Reunir la obra de inspiración. Ver [[inspiracion]] y el resumen del seminario.
+- [x] Revisar qué dice la ciencia de cada idea. Ver [[evidencia-cientifica]].
+- [ ] Definir el método de Cumbre. Ver [[metodo-de-cumbre]].
+- [ ] Definir la marca y el diseño. Ver [[marca-y-diseno]].
+- [ ] Describir cada funcionalidad. Ver [[funcionalidades]].
+- [ ] Definir la privacidad y lo legal. Ver [[privacidad-y-legal]].
+- [ ] *(por definir: qué más tiene que estar escrito antes de volver al código)*
 
-- El mapa es parte de la entrada a la app y aparece antes de la calibración inicial.
-- Los niveles se muestran en vertical, de arriba abajo. Ejemplo: del 10 al 1 (el número real de niveles está por definir).
-- Primero se ve el conjunto completo, con los niveles bloqueados desde el de arriba.
-- Luego la pantalla se desplaza hacia abajo y se enfoca en el primer nivel.
-- Ese primer nivel es el único que se selecciona automáticamente.
+## Fase 1: la formación inicial
 
-## Paso 3: el nivel 1
+Primera parte del [[alcance-mvp]]: el nombre, el mapa de niveles, el nivel 1 con su cinemática y calibración, y el ejemplo guiado.
 
-- Al seleccionar el primer nivel comienza la formación inicial.
-- El nivel 1 es la cinemática inicial más la calibración: el primer principio y las preguntas para personalizar.
-- La calibración ocurre antes de ver la primera lección y antes de la primera funcionalidad fuerte de la plataforma.
-- La cinemática es un video del creador integrado en la página, en fragmentos cortos, con las preguntas de la calibración entre fragmentos. Detalle y guion en [[cinematicas]].
+## Fase 2: el núcleo
 
-## Paso 4: ejemplo de cómo funciona la app
+Segunda parte del [[alcance-mvp]]: metas, tareas del día, marcar lo cumplido y rachas.
 
-- Después de la calibración y el video, se muestra un ejemplo de cómo funciona la aplicación.
-- Es la primera funcionalidad fuerte que encuentra la persona en la plataforma.
-- En qué momento exacto del recorrido aparece: por definir.
+## Fases siguientes
 
-## Pendientes de este archivo
+*(por definir)*
 
-- [x] Decidir cuándo aparece el mapa de niveles dentro del recorrido
-- [x] Decidir qué pasa al seleccionar el primer nivel
-- [x] Decidir cuál es la primera funcionalidad fuerte
-- [ ] Describir el ejemplo de cómo funciona la app
-- [ ] Decidir en qué momento exacto aparece ese ejemplo
-- [ ] Describir la primera cinemática (hay un guion provisional en [[cinematicas]])
-- [x] Decidir cómo se hacen las cinemáticas: video del creador. Ver [[cinematicas]]
+## Preguntas abiertas
 
-#cumbre #mvp #hoja-de-ruta
+- [ ] ¿Qué tiene que estar listo en las notas para dar por terminada la fase 0?
+- [ ] ¿Qué significa para ti que Cumbre sea "altamente profesional"?
+- [ ] ¿Qué pasa después del núcleo, hasta que la app esté publicada y cobrando? Ver [[modelo-de-negocio]].
+- [ ] ¿Hay una fecha a la que te gustaría llegar?
+
+#cumbre #hoja-de-ruta

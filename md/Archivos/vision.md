@@ -12,7 +12,7 @@ estado: borrador
 # Cumbre: visión
 
 > [!info] Borrador v0
-> Se completa con calma, una decisión a la vez. Siguiente nota: [[alcance-mvp]]. Recorrido del usuario en [[hoja-de-ruta]], tecnología en [[tecnologia]] y negocio en [[modelo-de-negocio]].
+> Se completa con calma, una decisión a la vez. Siguiente nota: [[alcance-mvp]]. Recorrido del usuario en [[recorrido-del-usuario]], tecnología en [[tecnologia]] y negocio en [[modelo-de-negocio]].
 
 ## Qué es Cumbre
 
@@ -53,10 +53,15 @@ Muchísimas personas están atrapadas en un bucle de decadencia: el caos interno
 ## Notas relacionadas
 
 - [[alcance-mvp]]: qué entra en el MVP y qué no
-- [[hoja-de-ruta]]: lo que ve la persona en sus primeras interacciones
+- [[hoja-de-ruta]]: el plan para construir la app, por fases
+- [[recorrido-del-usuario]]: lo que ve la persona en sus primeras interacciones
 - [[tecnologia]]: con qué se construye la app
 - [[cinematicas]]: cómo son los videos de la formación inicial y su guion
 - [[modelo-de-negocio]]: cómo gana dinero Cumbre
+- [[metodo-de-cumbre]]: los principios propios que enseña la app
+- [[marca-y-diseno]]: cómo se ve y cómo habla Cumbre
+- [[funcionalidades]]: cómo funciona exactamente cada parte de la app
+- [[privacidad-y-legal]]: qué datos guarda la app y qué avisos necesita
 - [[inspiracion]]: de dónde vienen las ideas y cómo usarlas sin copiar
 - [[evidencia-cientifica]]: qué ideas tienen respaldo científico y cuáles son mitos
 
@@ -66,6 +71,6 @@ Muchísimas personas están atrapadas en un bucle de decadencia: el caos interno
 - [x] Definir qué problema resuelve
 - [x] Crear [[alcance-mvp]]
 - [x] Reflejar la formación inicial en el MVP
-- [x] Enlazar con [[hoja-de-ruta]] y [[tecnologia]]
+- [x] Enlazar con [[recorrido-del-usuario]] y [[tecnologia]]
 
 #cumbre #mvp #vision

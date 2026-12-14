@@ -55,7 +55,7 @@ Para Cumbre esto significa:
 
 ## Por completar
 
-- [ ] ¿Qué ideas del seminario quieres llevar a Cumbre?
+- [ ] ¿Qué ideas del seminario quieres llevar a Cumbre? Se decide en [[metodo-de-cumbre]].
 - [ ] ¿Cómo se dice la idea central con tus propias palabras?
 - [ ] ¿Hay otras fuentes de inspiración además del seminario?
 - [ ] ¿Qué temas del seminario entran en Cumbre y cuáles no?
