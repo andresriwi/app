@@ -4,24 +4,53 @@
     "type": "split",
     "children": [
       {
-        "id": "c37ba10933d10a44",
+        "id": "b4fd53c5e46036a6",
         "type": "tabs",
         "children": [
           {
-            "id": "b841dfb85de187bc",
+            "id": "cef2897d8f6dd913",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "cinematicas.md",
+                "file": "evidencia-cientifica.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "cinematicas"
+              "title": "evidencia-cientifica"
+            }
+          },
+          {
+            "id": "10aad0a54586b7a8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "referencias/seminario-fenix/21 - Cómo aumentar su energía y vitalidad al máximo.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "21 - Cómo aumentar su energía y vitalidad al máximo"
+            }
+          },
+          {
+            "id": "3ab53e3b644a0ad2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "evidencia-cientifica.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "evidencia-cientifica"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -99,7 +128,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "cinematicas.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -188,14 +216,46 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "b841dfb85de187bc",
+  "active": "3ab53e3b644a0ad2",
   "lastOpenFiles": [
-    "Sin título.canvas",
-    "cinematicas.md",
-    "tecnologia.md",
-    "hoja de ruta del usuario.md",
-    "vision.md",
-    "alcance-mvp.md",
-    "Vision.md"
+    "cap 27.md",
+    "evidencia-cientifica.md.tmp.5564.47b010d61304",
+    "inspiracion.md.tmp.5564.1757d0094ea1",
+    "referencias/seminario-fenix/La clave de todo lo que está bien.md.tmp.5564.66411bcca11c",
+    "referencias/seminario-fenix/26 - Cómo formar súper niños.md.tmp.5564.918b9cf3836d",
+    "referencias/seminario-fenix/27 - Cómo encontrar el verdadero propósito de la vida.md",
+    "referencias/seminario-fenix/27 - Cómo encontrar el verdadero propósito de la vida.md.tmp.5564.ecb71ee47a2d",
+    "evidencia-cientifica.md.tmp.5564.a6cc6c08f626",
+    "inspiracion.md.tmp.5564.ba76ce440978",
+    "referencias/seminario-fenix/La clave de todo lo que está bien.md.tmp.5564.b08fc4876923",
+    "referencias/seminario-fenix/26 - Cómo formar súper niños.md",
+    "referencias/seminario-fenix/25 - Construyendo relaciones superiores.md",
+    "cap 26.md",
+    "cap 25.md",
+    "evidencia-cientifica.md.tmp.5564.f61be833a13a",
+    "inspiracion.md.tmp.5564.d342b92fd6e1",
+    "referencias/seminario-fenix/24 - Cómo desarrollar una personalidad de éxito.md",
+    "evidencia-cientifica.md",
+    "cap 24.md",
+    "cap 23.md",
+    "referencias/seminario-fenix/23 - Eliminando el estrés y la tensión.md",
+    "cap 22.md",
+    "referencias/seminario-fenix/22 - Entendiendo la relación mente-cuerpo.md",
+    "referencias/seminario-fenix/21 - Cómo aumentar su energía y vitalidad al máximo.md",
+    "referencias/seminario-fenix/20 - Técnicas creativas para la solución de problemas.md",
+    "cap 21.md",
+    "capítulo 20.md",
+    "notas-de-notion/La clave de todo lo que está bien/19) Aprovechando su genio interno 1096d661bedd80f98d64dbe15abbd4c3.md",
+    "notas-de-notion/La clave de todo lo que está bien/18) Cómo duplicar el poder mental 47b30e33e1f542aebe80cf8b44c191b7.md",
+    "referencias/seminario-fenix/11 - La nueva dieta mental.md",
+    "notas-de-notion/La clave de todo lo que está bien/11) La nueva dieta mental 1f7e92785a614ee985cc772a73efac20.md",
+    "referencias/seminario-fenix/19 - Aprovechando su genio interno.md",
+    "referencias/seminario-fenix/18 - Cómo duplicar el poder mental.md",
+    "referencias/seminario-fenix/17 - Estrategias de administración del tiempo.md",
+    "referencias/seminario-fenix/16 - Doce pasos hacia la consecución de las metas.md",
+    "referencias/seminario-fenix/imagenes/arbol-emociones-negativas.png",
+    "notas-de-notion/La clave de todo lo que está bien/6) Eliminando emociones negativas/Untitled.png",
+    "notas-de-notion/La clave de todo lo que está bien/Untitled.png",
+    "Sin título.canvas"
   ]
 }

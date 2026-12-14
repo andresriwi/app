@@ -12,11 +12,13 @@ estado: borrador
 # Cumbre: visión
 
 > [!info] Borrador v0
-> Se completa con calma, una decisión a la vez. Siguiente nota: [[alcance-mvp]]. Recorrido del usuario en [[hoja-de-ruta]] y tecnología en [[tecnologia]].
+> Se completa con calma, una decisión a la vez. Siguiente nota: [[alcance-mvp]]. Recorrido del usuario en [[hoja-de-ruta]], tecnología en [[tecnologia]] y negocio en [[modelo-de-negocio]].
 
 ## Qué es Cumbre
 
-Una app de desarrollo personal para alcanzar el éxito mediante hábitos y planificación diaria. Tiene un método y ejercicios propios, inspirados en principios generales (no en contenido de nadie en particular):
+Una app de desarrollo personal para alcanzar el éxito mediante hábitos y planificación diaria. Su idea central: **el éxito es predecible**. Si la persona sigue el camino completo, el éxito es seguro.
+
+Tiene un método y ejercicios propios, inspirados en el Seminario Fénix de Brian Tracy sin copiarlo (detalle en [[inspiracion]]). Algunos de sus principios:
 
 - Metas escritas
 - Prioridades
@@ -54,6 +56,9 @@ Muchísimas personas están atrapadas en un bucle de decadencia: el caos interno
 - [[hoja-de-ruta]]: lo que ve la persona en sus primeras interacciones
 - [[tecnologia]]: con qué se construye la app
 - [[cinematicas]]: cómo son los videos de la formación inicial y su guion
+- [[modelo-de-negocio]]: cómo gana dinero Cumbre
+- [[inspiracion]]: de dónde vienen las ideas y cómo usarlas sin copiar
+- [[evidencia-cientifica]]: qué ideas tienen respaldo científico y cuáles son mitos
 
 ## Pendientes de este archivo
 

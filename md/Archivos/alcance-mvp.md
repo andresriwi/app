@@ -12,7 +12,7 @@ estado: borrador
 # Cumbre: alcance del MVP
 
 > [!info] Borrador v0
-> Parte de la [[vision]]. El recorrido del usuario está en [[hoja-de-ruta]] y la tecnología en [[tecnologia]]. Regla: sin funciones extra hasta que lo esencial funcione.
+> Parte de la [[vision]]. El recorrido del usuario está en [[hoja-de-ruta]], la tecnología en [[tecnologia]] y el negocio en [[modelo-de-negocio]]. Regla: sin funciones extra hasta que lo esencial funcione.
 
 ## Entra en el MVP
 

@@ -1,3 +1,8 @@
 {
-  "showRibbon": false
+  "showRibbon": false,
+  "theme": "obsidian",
+  "enabledCssSnippets": [
+    "mis-estilos"
+  ],
+  "accentColor": ""
 }

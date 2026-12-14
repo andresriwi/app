@@ -1,0 +1,353 @@
+/* ==========================================================
+   TEMA PERSONALIZADO PARA OBSIDIAN
+   Funciona en modo oscuro y en modo claro.
+   Para cambiar los colores, edita la sección 1 (variables).
+   ========================================================== */
+
+
+/* ==========================================================
+   1. PALETA DE COLORES
+   ========================================================== */
+
+/* ---------- MODO OSCURO ---------- */
+.theme-dark {
+  /* Color de acento (violeta). Cambia el tono (h) para otro color:
+     0 = rojo, 30 = naranja, 140 = verde, 200 = azul, 260 = violeta, 330 = rosa */
+  --accent-h: 262;
+  --accent-s: 83%;
+  --accent-l: 66%;
+
+  /* Fondos */
+  --background-primary: #16161e;
+  --background-primary-alt: #1c1c26;
+  --background-secondary: #11111a;
+  --background-secondary-alt: #0d0d14;
+  --background-modifier-border: #2a2a3a;
+  --background-modifier-hover: rgba(167, 139, 250, 0.08);
+
+  /* Texto */
+  --text-normal: #dcdcf0;
+  --text-muted: #9a9ab5;
+  --text-faint: #5f5f7a;
+
+  /* Colores propios de este tema */
+  --mi-color-1: #a78bfa; /* violeta */
+  --mi-color-2: #2dd4bf; /* turquesa */
+  --mi-color-3: #f472b6; /* rosa */
+  --mi-color-4: #fbbf24; /* ámbar */
+  --mi-color-5: #60a5fa; /* azul */
+  --mi-color-6: #4ade80; /* verde */
+  --mi-resaltado: rgba(251, 191, 36, 0.25);
+  --mi-sombra: 0 4px 20px rgba(0, 0, 0, 0.45);
+}
+
+/* ---------- MODO CLARO ---------- */
+.theme-light {
+  --accent-h: 262;
+  --accent-s: 70%;
+  --accent-l: 55%;
+
+  --background-primary: #c2eae3e0;
+  --background-primary-alt: #f3f1fb;
+  --background-secondary: #f0eef8;
+  --background-secondary-alt: #e7e4f3;
+  --background-modifier-border: #ddd8ee;
+  --background-modifier-hover: rgba(124, 58, 237, 0.07);
+
+  --text-normal: #2a2840;
+  --text-muted: #6b6885;
+  --text-faint: #a5a2bd;
+
+  --mi-color-1: #7c3aed;
+  --mi-color-2: #0d9488;
+  --mi-color-3: #db2777;
+  --mi-color-4: #d97706;
+  --mi-color-5: #2563eb;
+  --mi-color-6: #16a34a;
+  --mi-resaltado: rgba(253, 224, 71, 0.55);
+  --mi-sombra: 0 4px 16px rgba(80, 60, 140, 0.12);
+}
+
+
+/* ==========================================================
+   2. TIPOGRAFÍA Y ÁREA DE ESCRITURA
+   ========================================================== */
+body {
+  --font-text-size: 17px;
+  --line-height-normal: 1.7;
+  --file-line-width: 820px;          /* ancho máximo del texto */
+  --font-text-theme: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-monospace-theme: "JetBrains Mono", "Fira Code", Consolas, monospace;
+}
+
+
+/* ==========================================================
+   3. TÍTULOS (cada nivel con su color)
+   ========================================================== */
+body {
+  --h1-color: var(--mi-color-1);
+  --h2-color: var(--mi-color-2);
+  --h3-color: var(--mi-color-3);
+  --h4-color: var(--mi-color-4);
+  --h5-color: var(--mi-color-5);
+  --h6-color: var(--text-muted);
+
+  --h1-size: 2.1em;
+  --h2-size: 1.7em;
+  --h3-size: 1.4em;
+  --h4-size: 1.2em;
+  --h1-weight: 800;
+  --h2-weight: 700;
+  --h3-weight: 700;
+}
+
+/* Línea degradada debajo del H1 (vista de lectura) */
+.markdown-rendered h1 {
+  padding-bottom: 0.3em;
+  border-bottom: 3px solid transparent;
+  border-image: linear-gradient(90deg, var(--mi-color-1), var(--mi-color-2), transparent) 1;
+}
+
+/* Barra lateral de color junto al H2 */
+.markdown-rendered h2 {
+  border-left: 4px solid var(--mi-color-2);
+  padding-left: 0.5em;
+}
+
+
+/* ==========================================================
+   4. NEGRITA, CURSIVA, RESALTADO Y ENLACES
+   ========================================================== */
+body {
+  --bold-color: var(--mi-color-4);
+  --italic-color: var(--mi-color-2);
+  --link-color: var(--mi-color-1);
+  --link-color-hover: var(--mi-color-3);
+  --link-external-color: var(--mi-color-5);
+  --link-external-color-hover: var(--mi-color-3);
+  --link-decoration: none;
+}
+
+/* ==texto resaltado== */
+.markdown-rendered mark,
+.cm-s-obsidian span.cm-highlight {
+  background-color: var(--mi-resaltado);
+  color: var(--text-normal);
+  border-radius: 4px;
+  padding: 0 3px;
+}
+
+/* Subrayado suave al pasar el ratón por un enlace */
+.markdown-rendered a.internal-link:hover,
+.markdown-rendered a.external-link:hover {
+  text-decoration: underline wavy;
+  text-underline-offset: 4px;
+}
+
+
+/* ==========================================================
+   5. ETIQUETAS (#tags) EN FORMA DE PÍLDORA
+   ========================================================== */
+body {
+  --tag-color: var(--mi-color-1);
+  --tag-background: rgba(167, 139, 250, 0.14);
+  --tag-background-hover: rgba(167, 139, 250, 0.26);
+  --tag-border-width: 1px;
+  --tag-border-color: rgba(167, 139, 250, 0.35);
+  --tag-radius: 999px;
+  --tag-padding-x: 0.7em;
+  --tag-weight: 600;
+}
+
+
+/* ==========================================================
+   6. CITAS (> texto)
+   ========================================================== */
+body {
+  --blockquote-border-thickness: 4px;
+  --blockquote-border-color: var(--mi-color-3);
+  --blockquote-color: var(--text-muted);
+  --blockquote-font-style: italic;
+}
+
+.markdown-rendered blockquote {
+  background-color: var(--background-primary-alt);
+  border-radius: 0 10px 10px 0;
+  padding: 0.6em 1em;
+}
+
+
+/* ==========================================================
+   7. CÓDIGO
+   ========================================================== */
+body {
+  --code-background: var(--background-primary-alt);
+  --code-normal: var(--mi-color-2);
+  --code-radius: 10px;
+}
+
+/* Bloques de código con borde y sombra */
+.markdown-rendered pre {
+  border: 1px solid var(--background-modifier-border);
+  box-shadow: var(--mi-sombra);
+}
+
+/* Código en línea */
+.markdown-rendered :not(pre) > code {
+  color: var(--mi-color-3);
+  padding: 0.1em 0.4em;
+  border-radius: 6px;
+}
+
+
+/* ==========================================================
+   8. LISTAS DE TAREAS (- [ ] y - [x])
+   ========================================================== */
+body {
+  --checkbox-radius: 6px;
+  --checkbox-color: var(--mi-color-6);
+  --checkbox-color-hover: var(--mi-color-6);
+  --checkbox-border-color: var(--text-faint);
+  --checklist-done-decoration: line-through;
+  --checklist-done-color: var(--text-faint);
+}
+
+
+/* ==========================================================
+   9. TABLAS
+   ========================================================== */
+.markdown-rendered table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.markdown-rendered th {
+  background-color: var(--background-secondary-alt);
+  color: var(--mi-color-1);
+  font-weight: 700;
+}
+
+.markdown-rendered tr:nth-child(even) td {
+  background-color: var(--background-primary-alt);
+}
+
+.markdown-rendered tr:hover td {
+  background-color: var(--background-modifier-hover);
+}
+
+
+/* ==========================================================
+   10. CALLOUTS (> [!note], > [!tip], etc.)
+   ========================================================== */
+.callout {
+  border-radius: 12px;
+  border-left: 5px solid rgb(var(--callout-color));
+  box-shadow: var(--mi-sombra);
+}
+
+/* Callout propio: > [!meta] Mi objetivo */
+.callout[data-callout="meta"] {
+  --callout-color: 251, 191, 36;
+  --callout-icon: lucide-target;
+}
+
+/* Callout propio: > [!idea] Algo que se me ocurrió */
+.callout[data-callout="idea"] {
+  --callout-color: 45, 212, 191;
+  --callout-icon: lucide-lightbulb;
+}
+
+
+/* ==========================================================
+   11. SEPARADOR (---)
+   ========================================================== */
+.markdown-rendered hr {
+  border: none;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--mi-color-1), var(--mi-color-2), transparent);
+  margin: 2em 0;
+}
+
+
+/* ==========================================================
+   12. EXPLORADOR DE ARCHIVOS Y PESTAÑAS
+   ========================================================== */
+/* Nota abierta resaltada en el explorador */
+.nav-file-title.is-active {
+  background-color: var(--background-modifier-hover) !important;
+  color: var(--mi-color-1) !important;
+  border-left: 3px solid var(--mi-color-1);
+  font-weight: 600;
+}
+
+.nav-file-title,
+.nav-folder-title {
+  border-radius: 6px;
+}
+
+/* Carpetas en negrita */
+.nav-folder-title-content {
+  font-weight: 600;
+}
+
+/* Pestaña activa con línea de acento arriba */
+.workspace-tab-header.is-active {
+  box-shadow: inset 0 2px 0 var(--mi-color-1);
+}
+
+
+/* ==========================================================
+   13. VISTA GRÁFICA (mapa de conexiones)
+   ========================================================== */
+.graph-view.color-fill {
+  color: var(--mi-color-1);            /* notas */
+}
+.graph-view.color-fill-focused {
+  color: var(--mi-color-3);            /* nota seleccionada */
+}
+.graph-view.color-fill-tag {
+  color: var(--mi-color-2);            /* etiquetas */
+}
+.graph-view.color-fill-attachment {
+  color: var(--mi-color-4);            /* adjuntos */
+}
+.graph-view.color-fill-unresolved {
+  color: var(--text-faint);            /* notas que aún no existen */
+}
+.graph-view.color-line {
+  color: var(--background-modifier-border);
+}
+.graph-view.color-line-highlight {
+  color: var(--mi-color-1);
+}
+
+
+/* ==========================================================
+   14. DETALLES FINALES
+   ========================================================== */
+/* Barra de desplazamiento delgada */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background-color: var(--background-modifier-border);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--mi-color-1);
+}
+
+/* Imágenes con esquinas redondeadas y sombra */
+.markdown-rendered img {
+  border-radius: 12px;
+  box-shadow: var(--mi-sombra);
+}
+
+/* Color al seleccionar texto */
+::selection {
+  background-color: rgba(167, 139, 250, 0.3);
+}
