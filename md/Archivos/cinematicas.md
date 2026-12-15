@@ -36,13 +36,14 @@ estado: borrador
 ## Guion del nivel 1
 
 > [!info] Listo para ensayar
-> Sigue lo definido en [[nivel-1]]. Léelo en voz alta y cambia lo que no dirías así. `{nombre}` se cambia por el nombre de la persona.
+> Sigue lo definido en [[nivel-1]]. Léelo en voz alta y cambia lo que no dirías así. El video es el mismo para todos, así que el nombre nunca se dice: aparece escrito en la pantalla donde dice `{nombre}`.
 >
 > *Reescrito el 2026-12-15. El prototipo todavía tiene el guion anterior; se cambia cuando se vuelva al código.*
 
 ### 1. Bienvenida · `01-bienvenida.mp4`
 
-- Hola, {nombre}. Qué bueno tenerte aquí.
+- Hola. Qué bueno tenerte aquí.
+- *(al decir "Hola", aparece escrito en la pantalla: "{nombre}")*
 - Cumbre nace de algo que viví: días llenos de ruido y la sensación de no avanzar.
 - Aquí vamos a salir de ese bucle, paso a paso.
 
@@ -87,7 +88,8 @@ estado: borrador
 
 ### 6. Cierre · `06-cierre.mp4`
 
-- Gracias, {nombre}. Hoy empezaste a mirar hacia adelante.
+- *(al decir "Gracias", aparece escrito en la pantalla: "{nombre}")*
+- Gracias. Hoy empezaste a mirar hacia adelante.
 - Ya diste el primer paso hacia tu cumbre.
 
 ## Pendientes de este archivo

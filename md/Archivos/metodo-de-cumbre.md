@@ -16,6 +16,7 @@ estado: borrador
 ## Qué es el método
 
 *existe un método que si lo sigues al pie de la letra tus chances de sobresalir en la vida se superan a sí mismas*
+El método Cumbre, es un método creado por mí que se basa con conceptos de psicología, (otras ramas aún por definir) y que busca concientizar a las personas y prepararlas para un estilo de vida más humano, más feliz, más de éxito. En este método se prioriza la autoconciencia, la regulación emocional y esperitual
 
 ## La idea central, con tus palabras
 
