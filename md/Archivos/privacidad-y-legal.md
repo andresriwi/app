@@ -23,11 +23,13 @@ Según [[tecnologia]], en el prototipo:
 
 - **El nombre** de la persona.
 - **Su avance** en los niveles.
+- **Sus respuestas** a las preguntas de la calibración.
 - Todo se guarda **en el navegador de la persona**, sin servidor ni base de datos. Cumbre no recibe esos datos.
 
 ## Qué datos podría guardar más adelante
 
-*(por decidir, según las funcionalidades de [[funcionalidades]])*
+- **La excusa y la acción** que la persona escribe en el ejercicio del nivel 1 (ver [[cinematicas]]). Es texto libre, así que puede contener algo muy personal.
+- *(lo demás, por decidir, según las funcionalidades de [[funcionalidades]])*
 
 > [!note] Datos sensibles
 > Las metas, los hábitos y, sobre todo, lo que la persona cuente sobre sus emociones, su salud o su pareja son datos muy personales. Si algún día salen del navegador (por ejemplo, con cuentas de usuario), hay que protegerlos con especial cuidado.

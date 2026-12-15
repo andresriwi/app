@@ -35,8 +35,10 @@ estado: borrador
 
 ## Guion del nivel 1
 
-> [!warning] Borrador provisional
-> Textos de prueba escritos para el prototipo. Reemplazarlos por lo que realmente se quiere decir. `{nombre}` se cambia por el nombre de la persona.
+> [!info] Listo para ensayar
+> Sigue lo definido en [[nivel-1]]. Léelo en voz alta y cambia lo que no dirías así. `{nombre}` se cambia por el nombre de la persona.
+>
+> *Reescrito el 2026-12-15. El prototipo todavía tiene el guion anterior; se cambia cuando se vuelva al código.*
 
 ### 1. Bienvenida · `01-bienvenida.mp4`
 
@@ -44,39 +46,58 @@ estado: borrador
 - Cumbre nace de algo que viví: días llenos de ruido y la sensación de no avanzar.
 - Aquí vamos a salir de ese bucle, paso a paso.
 
-### 2. Primer principio: metas escritas · `02-metas-escritas.mp4`
+### 2. Pregunta: cuando algo sale mal · `02-pregunta.mp4`
 
-- El primer principio es simple:
-- *(aparece la tarjeta "Principio 1: Metas escritas")*
-- una meta que no está escrita es solo un deseo.
-- Cuando la escribes, se vuelve algo que puedes mirar y revisar cada día.
+- Antes de empezar, una pregunta. Aquí no hay respuestas malas.
+- Cuando algo te sale mal, ¿qué es lo primero que haces?
+- Opciones: *Busco qué o quién lo causó* · *Me culpo y le doy vueltas* · *Pienso qué puedo hacer ahora*
 
-### 3. Pregunta: cómo son tus días · `03-pregunta-dias.mp4`
+### 3. La historia · `03-historia.mp4`
 
-- Antes de seguir, quiero conocerte.
-- ¿Cómo describirías tus días ahora mismo?
-- Opciones: *Caóticos, sin rumbo* · *Ocupados, pero sin avanzar en lo que importa* · *Bastante ordenados; quiero ir más allá*
+- Te cuento lo que hacía yo.
+- Durante mucho tiempo le eché la culpa de mi vida a la crianza que tuve.
+- Un día pensé que quizás hicieron lo que pudieron, con lo que tenían.
+- Y entendí algo más: ahora soy adulto. Hacer algo con mi vida me toca a mí.
+- Quejarme del pasado no lo iba a cambiar.
+- Cuando solté esa culpa, hacerme cargo de mi vida se volvió más fácil.
+- Si a ti te hicieron daño, no tienes que justificarlo. Lo que sigue en tu vida puede ser tuyo.
 
-### 4. Pregunta: metas escritas · `04-pregunta-metas.mp4`
+### 4. Primer principio: responsabilidad · `04-responsabilidad.mp4`
 
-- ¿Tienes alguna meta escrita hoy?
-- Opciones: *No, ninguna* · *Sí, pero casi nunca las reviso* · *Sí, y las reviso seguido*
+- Cuando algo sale mal, casi siempre buscamos a quién culpar: a otra persona, a la situación o a nosotros mismos.
+- Pero la culpa se queda mirando lo que ya pasó.
+- *(aparece la tarjeta "Principio 1: Responsabilidad")*
+- La responsabilidad es otra cosa. No es decir "fue mi culpa".
+- Es preguntarse: "¿qué hago yo con esto, de aquí en adelante?".
+- El pasado no lo puedes cambiar. En tu presente y en tu futuro sí puedes hacer algo.
 
-### 5. Pregunta: tiempo diario · `05-pregunta-tiempo.mp4`
+### 5. Ejercicio: de la excusa a la acción · `05-ejercicio.mp4`
 
-- ¿Cuánto tiempo al día puedes dedicarle a Cumbre?
-- Opciones: *5 minutos* · *15 minutos* · *30 minutos o más*
+- Ahora te toca a ti.
+- Todos tenemos una excusa que repetimos. ¿Cuál es la tuya?
+- *(la persona escribe su excusa; ejemplo en gris: "No tengo tiempo")*
+- ¿Qué cosa pequeña, que sí depende de ti, puedes hacer hoy?
+- *(la persona escribe su acción; ejemplo en gris: "Apagar el celular 15 minutos")*
+- *(la excusa se desvanece y la acción queda iluminada en una tarjeta)*
+
+> [!note] Cómo funciona
+> - Son dos respuestas escritas, no botones. El prototipo todavía no permite escribir dentro de la cinemática.
+> - Lo que la persona escribe se guarda solo en su navegador. Ver [[privacidad-y-legal]].
+> - Si la excusa es en realidad algo grave (una enfermedad, un duelo, violencia), la app no la trata como excusa. Por eso debajo se lee: "Si lo que te frena es algo serio, no es una excusa. Puedes saltar este paso."
 
 ### 6. Cierre · `06-cierre.mp4`
 
-- Gracias, {nombre}. Con esto voy a ajustar Cumbre a ti.
+- Gracias, {nombre}. Hoy empezaste a mirar hacia adelante.
 - Ya diste el primer paso hacia tu cumbre.
 
 ## Pendientes de este archivo
 
 - [x] Decidir cómo se hacen las cinemáticas
-- [ ] Escribir el guion real del nivel 1
-- [ ] Decidir las preguntas reales de la calibración
+- [x] Escribir el guion del nivel 1 (falta ensayarlo en voz alta)
+- [x] Decidir las preguntas del nivel 1: *una sola, al principio.*
+- [ ] Decidir dónde van las otras dos preguntas: "¿Cómo describirías tus días ahora mismo?" y "¿Cuánto tiempo al día puedes dedicarle a Cumbre?"
+- [x] Decidir si el ejercicio de la responsabilidad (cambiar una excusa por una acción pequeña) va dentro del nivel 1 o después: *dentro, justo antes del cierre. Decidido el 2026-12-15.*
+- [ ] Decidir si la app le pregunta después a la persona si hizo su acción
 - [ ] Grabar los fragmentos del nivel 1
 - [ ] Decidir si alguna respuesta cambia el fragmento siguiente
 

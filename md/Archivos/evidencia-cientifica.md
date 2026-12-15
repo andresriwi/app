@@ -126,6 +126,13 @@ estado: borrador
 ### ⚠️ La mayoría de las preocupaciones nunca pasan (capítulo 8)
 - **Qué dice la ciencia:** los porcentajes exactos (40 %, 30 %, 12 %…) no vienen de un estudio conocido. Pero un estudio de 2019 (LaFreniere y Newman) encontró que alrededor del **91 %** de las preocupaciones de las personas con ansiedad no se cumplieron. La idea general se sostiene.
 
+### ⚠️ Hacerse responsable de la propia vida (capítulos 5 y 6)
+- **Qué dice la ciencia:** lo más cercano que se ha estudiado es el "locus de control interno": creer que lo que uno hace influye en lo que le pasa. Un metaanálisis sobre el trabajo (Ng, Sorensen y Eby, 2006) lo asoció con mejores resultados laborales y más motivación. Es una **asociación**: no demuestra que una cosa cause la otra.
+- **Responsabilidad no es culpa:** tratarse con amabilidad después de fallar no vuelve conformista. En cuatro experimentos (Breines y Chen, 2012), aumentó la motivación para mejorar y para reparar el daño hecho.
+- **Matiz:** no todo depende de uno. Hay situaciones graves, como la pobreza, la violencia o un duelo, que la persona no eligió.
+- **Para Cumbre:** es el principio del nivel 1 (ver [[metodo-de-cumbre]]). Se enseña como "qué puedo hacer yo desde ahora", nunca como "todo lo que te pasa es tu culpa".
+- **Fuentes:** [Ng y su equipo, 2006](https://repository.hku.hk/handle/10722/86028) · [Breines y Chen, 2012](https://pubmed.ncbi.nlm.nih.gov/22645164/). *Revisadas solo por resumen; falta leer los artículos completos.*
+
 ### ❌ "No existe la enfermedad mental, solo irresponsabilidad" (capítulo 6)
 - **Qué dice la ciencia:** es la opinión de Thomas Szasz, muy discutida y rechazada por la psiquiatría actual. Las enfermedades mentales existen y no son falta de responsabilidad.
 - **Para Cumbre:** no se debe decir en la app. Podría hacer daño a alguien con depresión o ansiedad, y le restaría seriedad a la app.

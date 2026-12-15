@@ -9,9 +9,9 @@ Cada nivel responde a lo mismo:
 
 ## Nivel 1 — [[nivel-1]]
 - **Qué es:** la cinemática inicial más la calibración. Ocurre una sola vez.
-- **Principio:** el primero. Por definir cuál.
+- **Principio:** la responsabilidad (ver [[metodo-de-cumbre]]).
 - **Funcionalidad:** el ejemplo guiado de cómo funciona la app (ver [[recorrido-del-usuario]]).
-- **Para pasarlo:** ver la cinemática y responder las preguntas de calibración.
+- **Para pasarlo:** basta con completarlo: la cinemática, unas pocas preguntas y ejercicios pequeños. Detalle en [[nivel-1]].
 
 ## Nivel 2 — [[nivel-2]]
 - **Principio:** por definir.
